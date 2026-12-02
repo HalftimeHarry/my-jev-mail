@@ -1,0 +1,20 @@
+# Never commit OAuth client secrets or tokens
+client_secret*.json
+client.json
+*.credentials.json
+token*.json
+
+node_modules/
+dist/
+.DS_Store
+*.log
+.env
+
+# Local Jev-Mail onboarding state and credentials
+google-client.json
+google-tokens.json
+installation.json
+.cli-lock/
+jev-mail.yaml
+*.credentials.json
+*.oauth.json
